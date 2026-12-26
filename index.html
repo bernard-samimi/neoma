@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEOMA — Application Android hors-ligne</title>
+  <meta name="description" content="Téléchargez NEOMA pour Android : numérologie vibratoire 100 % hors-ligne, 6 branches d'exploration, lecture vocale et rapports PDF sur votre téléphone.">
+  <link rel="icon" type="image/png" href="neoma-icon.png">
+  <style>
+    :root {
+      --bg: #071022;
+      --bg-card: #0e1c38;
+      --bg-soft: #122447;
+      --gold: #e6c36a;
+      --gold-dim: rgba(230, 195, 106, 0.25);
+      --text: #eef2fa;
+      --muted: #b5c1d8;
+      --ok: #7be0ad;
+      --warn-bg: rgba(230, 195, 106, 0.09);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, sans-serif;
+      background: radial-gradient(circle at top center, #11244a 0%, var(--bg) 60%);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 28px 18px 48px;
+    }
+    .hero {
+      text-align: center;
+      padding: 20px 16px 26px;
+      background: linear-gradient(180deg, rgba(18, 36, 71, 0.85), rgba(14, 28, 56, 0.92));
+      border: 1px solid var(--gold-dim);
+      border-radius: 22px;
+      box-shadow: 0 18px 45px rgba(0, 0, 0, 0.45);
+    }
+    .logo {
+      width: 108px;
+      height: 108px;
+      border-radius: 24px;
+      box-shadow: 0 8px 28px rgba(230, 195, 106, 0.22);
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 4px 0 6px;
+      font-size: 2rem;
+      letter-spacing: 0.08em;
+      color: var(--gold);
+    }
+    .tagline {
+      margin: 0 auto 18px;
+      max-width: 560px;
+      color: var(--muted);
+      font-size: 1.03rem;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+    .badge {
+      font-size: 0.85rem;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: var(--text);
+    }
+    .btn-dl {
+      display: inline-block;
+      padding: 15px 28px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #f0d27d, #cda448);
+      color: #091224;
+      font-weight: 700;
+      font-size: 1.06rem;
+      text-decoration: none;
+      box-shadow: 0 10px 26px rgba(230, 195, 106, 0.28);
+      transition: transform 0.15s ease;
+    }
+    .btn-dl:hover { transform: translateY(-1px); }
+    .meta-dl {
+      margin-top: 12px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .meta-dl a { color: var(--gold); }
+    section {
+      margin-top: 22px;
+      padding: 20px 20px;
+      background: var(--bg-card);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 18px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.18rem;
+      color: var(--gold);
+    }
+    .warn-box {
+      background: var(--warn-bg);
+      border: 1px solid var(--gold-dim);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 14px;
+      font-size: 0.96rem;
+    }
+    ol.steps {
+      margin: 0;
+      padding-left: 20px;
+    }
+    ol.steps li {
+      margin-bottom: 10px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+    }
+    .branch {
+      background: var(--bg-soft);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+    .branch strong {
+      display: block;
+      color: var(--gold);
+      margin-bottom: 4px;
+      font-size: 0.96rem;
+    }
+    .branch span {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .tech-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      font-size: 0.92rem;
+    }
+    .tech-list li {
+      padding: 7px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    }
+    .tech-list li:last-child { border-bottom: none; }
+    code {
+      display: inline-block;
+      word-break: break-all;
+      background: rgba(0, 0, 0, 0.35);
+      padding: 3px 7px;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      color: var(--ok);
+    }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    footer a { color: var(--gold); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <img src="neoma-icon.png" alt="Icône NEOMA" class="logo">
+      <h1>NEOMA</h1>
+      <p class="tagline">
+        Votre sanctuaire de numérologie vibratoire <strong>100 % hors-ligne</strong> :
+        6 branches d'exploration, synthèses audio embarquées et rapports PDF complets directement sur votre téléphone Android.
+      </p>
+      <div class="badges">
+        <span class="badge">Gratuit &amp; sans publicité</span>
+        <span class="badge">Sans compte ni inscription</span>
+        <span class="badge">0 permission Internet</span>
+      </div>
+      <a class="btn-dl" href="https://github.com/bernard-samimi/neoma/releases/download/v1.0/NEOMA-v1.0-arm64.apk">
+        Télécharger NEOMA v1.0 (Android)
+      </a>
+      <p class="meta-dl">
+        Fichier <strong>NEOMA-v1.0-arm64.apk</strong> · 795 Mio (833,6 Mo) · Android 7.0+ (arm64-v8a)<br>
+        En cas de souci avec le lien direct : <a href="https://github.com/bernard-samimi/neoma/releases">voir la page des versions</a>.
+      </p>
+    </header>
+
+    <section>
+      <h2>Installer NEOMA sur Android (en 3 étapes simples)</h2>
+      <div class="warn-box">
+        <strong>Pourquoi Android affiche-t-il un message d'avertissement ?</strong><br>
+        Comme NEOMA est distribuée directement par son auteur sans passer par le Google Play Store, Android affiche automatiquement un message standard du type
+        <em>« Ce fichier peut être dangereux »</em> ou <em>« Sources inconnues »</em>. C'est un avertissement générique appliqué à toute application installée hors Play Store.
+      </div>
+      <ol class="steps">
+        <li><strong>Téléchargez</strong> : appuyez sur le bouton doré ci-dessus. Si votre navigateur demande une confirmation, choisissez <em>Télécharger quand même</em>.</li>
+        <li><strong>Ouvrez le fichier</strong> : une fois le téléchargement terminé (~834 Mo), appuyez sur la notification (ou ouvrez votre dossier <em>Téléchargements</em> et touchez <code>NEOMA-v1.0-arm64.apk</code>).</li>
+        <li><strong>Autorisez et installez</strong> : si Android affiche <em>« Par mesure de sécurité, votre téléphone n'est pas autorisé à installer des applis inconnues depuis cette source »</em>, touchez <strong>Paramètres</strong>, activez <strong>Autoriser depuis cette source</strong>, revenez en arrière et touchez <strong>Installer</strong>.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Les 6 branches d'exploration</h2>
+      <div class="grid">
+        <div class="branch">
+          <strong>Des clés pour Comprendre...</strong>
+          <span>Votre profil complet, vos cycles annuels et mensuels (Avery, Decoz, Suarès).</span>
+        </div>
+        <div class="branch">
+          <strong>À la croisée des chemins</strong>
+          <span>Éclairer une décision ou un choix important au bon moment.</span>
+        </div>
+        <div class="branch">
+          <strong>À deux — Un lit de différence</strong>
+          <span>Comprendre les résonances et dynamiques d'une relation affective.</span>
+        </div>
+        <div class="branch">
+          <strong>À deux — Au travail</strong>
+          <span>Analyser une collaboration ou un partenariat professionnel.</span>
+        </div>
+        <div class="branch">
+          <strong>… et même si ça coûte un bras !</strong>
+          <span>Sonder un véhicule ou un achat engageant avant de vous décider.</span>
+        </div>
+        <div class="branch">
+          <strong>Un toit : oui… et bien plus</strong>
+          <span>Sentir l'accord d'un lieu de vie, d'un logement ou d'un déménagement.</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Transparence, sécurité &amp; IA locale optionnelle</h2>
+      <ul class="tech-list">
+        <li><strong>Confidentialité absolue :</strong> NEOMA ne demande <strong>pas la permission Internet</strong> à l'installation. Vos prénoms, dates, audios et rapports PDF restent exclusivement sur votre appareil.</li>
+        <li><strong>IA locale Qwen (optionnelle) :</strong> dès l'installation, toutes les branches, les voix Kokoro, les musiques et les rapports PDF fonctionnent immédiatement. Sur les appareils récents (&ge; 6 Go de RAM), vous pouvez ajouter ultérieurement le modèle IA local optionnel (<code>Qwen3-4B</code>, ~2,5 Go) depuis la page <em>Gestion IA locale</em> de l'application.</li>
+        <li><strong>Signature de l'auteur :</strong> <code>CN=Bernard Samimi, O=NEOMA, C=FR</code></li>
+        <li><strong>Empreinte SHA-256 de l'APK v1.0 :</strong><br><code>6D73555F96D4981588AAF59170AD580C626D89E1843FA885A23A9AFA1F55314A</code></li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>
+        NEOMA — Bernard Samimi ·
+        <a href="confidentialite.html">Politique de confidentialité</a>
+      </p>
+    </footer>
+  </main>
+</body>
+</html>
