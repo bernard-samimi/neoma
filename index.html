@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NEOMA 1.3 — Application Android hors-ligne</title>
-  <meta name="description" content="Téléchargez NEOMA 1.3 ou NEOMA Lite 1.3 pour Android : numérologie vibratoire 100 % hors-ligne, 6 branches d'exploration, lecture vocale et rapports PDF sur votre téléphone.">
+  <title>NEOMA 1.3 — Application Android &amp; Windows hors-ligne</title>
+  <meta name="description" content="Téléchargez NEOMA 1.3 pour Android (Complète ou Lite) et Windows 10/11 : numérologie vibratoire 100 % hors-ligne, 6 branches d'exploration, lecture vocale et rapports PDF.">
   <link rel="icon" type="image/png" href="neoma-icon.png">
   <style>
     :root {
@@ -30,7 +30,7 @@
       -webkit-font-smoothing: antialiased;
     }
     .wrap {
-      max-width: 760px;
+      max-width: 880px;
       margin: 0 auto;
       padding: 28px 18px 48px;
     }
@@ -90,7 +90,7 @@
     }
     .dl-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
       gap: 14px;
       margin-top: 6px;
       text-align: left;
@@ -108,6 +108,9 @@
     .dl-card.lite {
       border-color: var(--ice-dim);
     }
+    .dl-card.win {
+      border-color: rgba(123, 224, 173, 0.35);
+    }
     .dl-card-title {
       font-weight: 700;
       font-size: 1.05rem;
@@ -115,6 +118,9 @@
     }
     .dl-card.lite .dl-card-title {
       color: var(--ice);
+    }
+    .dl-card.win .dl-card-title {
+      color: var(--ok);
     }
     .dl-card-desc {
       margin: 0;
@@ -138,6 +144,11 @@
       background: linear-gradient(135deg, #a8d4ff, #5b9ce6);
       color: #071426;
       box-shadow: 0 8px 22px rgba(142, 197, 255, 0.2);
+    }
+    .btn-dl.win {
+      background: linear-gradient(135deg, #98ecc0, #46b57f);
+      color: #061c12;
+      box-shadow: 0 8px 22px rgba(123, 224, 173, 0.2);
     }
     .btn-dl:hover { transform: translateY(-1px); }
     .meta-dl {
@@ -231,42 +242,54 @@
       <span class="version-pill">Version 1.3</span>
       <p class="tagline">
         Votre sanctuaire de numérologie vibratoire <strong>100 % hors-ligne</strong> :
-        6 branches d'exploration, synthèses audio embarquées et rapports PDF complets directement sur votre téléphone Android.
+        6 branches d'exploration, synthèses audio embarquées et rapports PDF complets directement sur votre téléphone Android ou votre PC Windows.
       </p>
       <div class="badges">
         <span class="badge">Gratuit &amp; sans publicité</span>
         <span class="badge">Sans compte ni inscription</span>
-        <span class="badge">0 permission Internet</span>
+        <span class="badge">Android &amp; Windows</span>
       </div>
 
       <div class="dl-grid">
         <div class="dl-card">
           <div>
-            <div class="dl-card-title">NEOMA 1.3 (Complète)</div>
+            <div class="dl-card-title">NEOMA 1.3 (Android)</div>
             <p class="dl-card-desc">
               <strong>737,1 Mo</strong> · Voix neuronale Kokoro embarquée + bascule libre vers la voix système Android. Recommandée sur smartphones récents (&ge; 6 Go de RAM).
             </p>
           </div>
           <a class="btn-dl" href="https://github.com/bernard-samimi/neoma/releases/download/v1.3/NEOMA_1.3.apk">
-            Télécharger NEOMA 1.3
+            Télécharger APK 1.3
           </a>
         </div>
 
         <div class="dl-card lite">
           <div>
-            <div class="dl-card-title">NEOMA Lite 1.3</div>
+            <div class="dl-card-title">NEOMA Lite 1.3 (Android)</div>
             <p class="dl-card-desc">
               <strong>398,7 Mo</strong> · Mêmes 6 branches, mêmes rapports PDF et mêmes musiques, avec la voix système Android. Idéale pour smartphones modestes ou stockage réduit.
             </p>
           </div>
           <a class="btn-dl lite" href="https://github.com/bernard-samimi/neoma/releases/download/v1.3/NEOMA_Lite_1.3.apk">
-            Télécharger NEOMA Lite 1.3
+            Télécharger APK Lite 1.3
+          </a>
+        </div>
+
+        <div class="dl-card win">
+          <div>
+            <div class="dl-card-title">NEOMA 1.3 (Windows)</div>
+            <p class="dl-card-desc">
+              <strong>718,2 Mo</strong> · Édition complète Windows 10/11 (64 bits) : voix Kokoro-82M + voix Windows, 92 musiques, 6 médaillons 3D WebGL, export PDF et Qwen3-4B optionnel.
+            </p>
+          </div>
+          <a class="btn-dl win" href="https://github.com/bernard-samimi/neoma/releases/download/v1.3/NEOMA_1.3_Windows.zip">
+            Télécharger ZIP Windows
           </a>
         </div>
       </div>
 
       <p class="meta-dl">
-        Android 7.0+ (arm64-v8a) · Les deux éditions peuvent coexister sur le même téléphone.<br>
+        Android 7.0+ (arm64-v8a) · Windows 10/11 64 bits (édition complète uniquement, pas de version Lite sur PC).<br>
         En cas de souci avec les liens directs : <a href="https://github.com/bernard-samimi/neoma/releases">voir la page des versions</a>.
       </p>
     </header>
@@ -282,6 +305,19 @@
         <li><strong>Téléchargez</strong> : choisissez <strong>NEOMA 1.3</strong> ou <strong>NEOMA Lite 1.3</strong> ci-dessus. Si votre navigateur demande une confirmation, choisissez <em>Télécharger quand même</em>.</li>
         <li><strong>Ouvrez le fichier</strong> : une fois le téléchargement terminé, appuyez sur la notification (ou ouvrez votre dossier <em>Téléchargements</em> et touchez <code>NEOMA_1.3.apk</code> ou <code>NEOMA_Lite_1.3.apk</code>).</li>
         <li><strong>Autorisez et installez</strong> : si Android affiche <em>« Par mesure de sécurité, votre téléphone n'est pas autorisé à installer des applis inconnues depuis cette source »</em>, touchez <strong>Paramètres</strong>, activez <strong>Autoriser depuis cette source</strong>, revenez en arrière et touchez <strong>Installer</strong>.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Installer NEOMA sur Windows 10/11 (en 3 étapes simples)</h2>
+      <div class="warn-box">
+        <strong>Archive portable prête à l'emploi (sans installateur intrusif) :</strong><br>
+        NEOMA Windows embarque un runtime officiel signé (Python Software Foundation) compatible avec <em>Smart App Control</em> sous Windows 11. Si Windows SmartScreen affiche un avertissement lors du tout premier lancement du fichier <code>.bat</code>, cliquez sur <strong>Informations complémentaires</strong> puis <strong>Exécuter quand même</strong>.
+      </div>
+      <ol class="steps">
+        <li><strong>Téléchargez</strong> : cliquez sur <strong>Télécharger ZIP Windows</strong> ci-dessus pour récupérer <code>NEOMA_1.3_Windows.zip</code>.</li>
+        <li><strong>Extrayez tout le dossier</strong> : faites un clic droit sur l'archive &rarr; <strong>Extraire tout…</strong> vers un emplacement de votre choix (par exemple <code>Documents\NEOMA</code>). Ne lancez pas NEOMA depuis l'aperçu du fichier ZIP sans l'avoir extrait.</li>
+        <li><strong>Lancez l'application</strong> : ouvrez le dossier extrait et double-cliquez sur <code>Lancer NEOMA.bat</code>. Vos préférences et rapports resteront stockés en local dans <code>%LOCALAPPDATA%\NEOMA</code>.</li>
       </ol>
     </section>
 
@@ -318,13 +354,14 @@
     <section>
       <h2>Transparence, sécurité &amp; IA locale optionnelle</h2>
       <ul class="tech-list">
-        <li><strong>Confidentialité absolue :</strong> NEOMA et NEOMA Lite ne demandent <strong>pas la permission Internet</strong> à l'installation. Vos prénoms, dates, audios et rapports PDF restent exclusivement sur votre appareil.</li>
-        <li><strong>Voix &amp; fluidité :</strong> <em>NEOMA 1.3</em> embarque la voix neuronale hors-ligne Kokoro avec possibilité de basculer à tout moment vers la voix système Android (automatiquement en cas de mémoire limitée, ou manuellement sur les écrans d'écoute). <em>NEOMA Lite 1.3</em> utilise directement la voix système Android pour rester presque deux fois plus légère.</li>
-        <li><strong>IA locale Qwen (optionnelle) :</strong> dès l'installation, toutes les branches, les lectures vocales, les musiques et les rapports PDF fonctionnent immédiatement. Sur les appareils récents (&ge; 6 Go de RAM), vous pouvez ajouter ultérieurement le modèle IA local optionnel (<code>Qwen3-4B</code>, ~2,5 Go) depuis la page <em>Gestion IA locale</em> de l'application.</li>
-        <li><strong>Signature de l'auteur :</strong> <code>CN=Bernard Samimi, O=NEOMA, C=FR</code></li>
+        <li><strong>Confidentialité absolue :</strong> sur Android, NEOMA et NEOMA Lite ne demandent <strong>pas la permission Internet</strong> à l'installation. Sur Windows comme sur Android, aucun compte ni serveur tiers n'est requis : vos prénoms, dates, audios et rapports PDF restent exclusivement sur votre appareil.</li>
+        <li><strong>Voix &amp; fluidité :</strong> <em>NEOMA 1.3</em> (Android &amp; Windows) embarque la voix neuronale hors-ligne Kokoro-82M avec possibilité de basculer à tout moment vers la voix système. <em>NEOMA Lite 1.3</em> (Android uniquement) utilise directement la voix système Android pour rester presque deux fois plus légère.</li>
+        <li><strong>IA locale Qwen (optionnelle) :</strong> dès l'installation, toutes les branches, les lectures vocales, les musiques et les rapports PDF fonctionnent immédiatement. Sur les téléphones (&ge; 6 Go de RAM) et sur PC Windows, vous pouvez ajouter ultérieurement le modèle IA local optionnel (<code>Qwen3-4B</code>, ~2,5 Go) depuis la page <em>Gestion IA locale</em> de l'application.</li>
+        <li><strong>Signature Android :</strong> <code>CN=Bernard Samimi, O=NEOMA, C=FR</code></li>
         <li><strong>Empreintes SHA-256 (v1.3) :</strong><br>
           <code>NEOMA_1.3.apk</code> : <code>43E6CC65418D71FE797403DEE9F9ECF9A45B88A4053025D12BD3D19351F071E5</code><br>
-          <code>NEOMA_Lite_1.3.apk</code> : <code>ACCB0A995ACA80DC58B30DD80ACCA406DC1D382F4416E2E01C593316F801A5D7</code>
+          <code>NEOMA_Lite_1.3.apk</code> : <code>ACCB0A995ACA80DC58B30DD80ACCA406DC1D382F4416E2E01C593316F801A5D7</code><br>
+          <code>NEOMA_1.3_Windows.zip</code> : <code>00BF96BF855AA135F5E338BD3D2C44A2F2C1B05D19FC76ADB0A80ECDF94D2E67</code>
         </li>
       </ul>
     </section>
